@@ -1,0 +1,42 @@
+{
+  "api_key": "",
+  "chat_model": "gpt-3.5-turbo",
+  "chat_model_platform": "openai",
+  "embedding_model": {
+    "legacy_transformers": true,
+    "model_name": "nomic-embed-text",
+    "platform": "ollama",
+    "url": "http://localhost:11434"
+  },
+  "smart_blocks": {
+    "embed_model": {
+      "model_name": "nomic-embed-text",
+      "platform": "ollama",
+      "url": "http://localhost:11434"
+    }
+  },
+  "folder_exclusions": [
+    ".obsidian",
+    ".git",
+    ".trash"
+  ],
+  "file_exclusions": [],
+  "header_exclusions": [],
+  "path_only": [],
+  "show_full_path": false,
+  "expanded_view": true,
+  "language": "zh",
+  "log_render": false,
+  "log_render_files": false,
+  "skip_sections": false,
+  "smart_change_active": false,
+  "smart_change": {
+    "model": "gpt-3.5-turbo",
+    "platform": "openai",
+    "api_key": "",
+    "max_tokens": 250
+  },
+  "version": "4.5.0",
+  "installed_at": 1779725696906,
+  "last_version": "4.5.0"
+}

@@ -1,0 +1,23 @@
+# ============================================================
+# KnowledgeVault Starter — 配置文件
+# 复制本文件为 config.ini，并填写你的实际路径
+# ============================================================
+
+# --- Vault 配置 ---
+# 你的 Obsidian Vault 根路径（绝对路径）
+VAULT_PATH=/Users/<你的用户名>/Documents/KnowledgeVault
+
+# --- Get笔记同步配置（可选，不需要则留空或填 DISABLED）---
+# Get笔记 App 的本地数据目录（Windows 用户需改路径）
+GETNOTES_DIR=/Users/<你的用户名>/Documents/Get笔记
+
+# --- Obsidian 配置（一般无需修改）---
+# Obsidian 可执行文件路径（用于 launchd 任务）
+OBSIDIAN_PATH=/Applications/Obsidian.app/Contents/MacOS/Obsidian
+
+# --- 自动化配置 ---
+# WorkBuddy 自动化中各任务的触发时间（如需修改）
+IMA_SYNC_TIME=21:00
+COMPILE_TIME=22:30
+LINT_TIME=SUNDAY:20:00
+DIGEST_TIME=08:00

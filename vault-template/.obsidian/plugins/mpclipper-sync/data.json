@@ -1,0 +1,25 @@
+{
+  "s3Endpoint": "https://s3.bitiful.net",
+  "s3Region": "cn-east-1",
+  "s3BucketName": "images-obs",
+  "s3AccessKey": "vc4DG84OMmDW6T8DvNFIDxtm",
+  "s3AccessSecret": "txrqX7lrndvbWaVN7bSBcJRNpVGXSvN",
+  "s3FilePath": "obclipper",
+  "storageType": "s3",
+  "syncFolder": "",
+  "groupByDate": false,
+  "concurrentDownloads": 3,
+  "conflictAction": "keep_newer",
+  "autoSync": false,
+  "autoSyncInterval": 5,
+  "lastSyncTime": "2026/5/26 02:25:19",
+  "lastSyncTimestamp": 1779733519865,
+  "fileETags": {},
+  "syncStats": {
+    "totalSyncs": 2,
+    "lastSyncDuration": 459,
+    "averageSyncDuration": 559.5,
+    "totalFilesDownloaded": 1,
+    "totalBytesDownloaded": 0
+  }
+}

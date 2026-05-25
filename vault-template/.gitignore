@@ -1,0 +1,25 @@
+# Obsidian
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.obsidian/community-plugins.json
+.obsidian/core-plugins.json
+.obsidian/hotkeys.json
+.obsidian/app.json
+.obsidian/appearance.json
+
+# System
+.DS_Store
+Thumbs.db
+
+# Trash
+.trash/
+
+# Temp
+*.tmp
+*.bak
+
+
+
+
+# Ignore Smart Environment folder
+.smart-env
